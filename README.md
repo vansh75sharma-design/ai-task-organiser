@@ -1,44 +1,68 @@
-# AI Task Organiser by Vansh Sharma
+# AI Task Organiser
 
-A lightweight, responsive dark-themed task organiser dashboard built with **React**, **TypeScript**, and **Tailwind CSS** featuring purple and blue accents, browser `localStorage` persistence, live task statistics, and a clearly labelled **Demo AI Suggestions** panel.
+A clean, modern task management application built with React, TypeScript and Tailwind CSS, with AI-powered suggestions to help users organise their work.
 
-No paid APIs, subscriptions, or external databases are required.
+**Live Demo:** https://ai-task-organiser-rgvb.vercel.app/
+
+**GitHub Repository:** https://github.com/vansh75sharma-design/ai-task-organiser
 
 ## Features
 
-- **Add Tasks**: Create tasks with a title, optional description, priority (`High`, `Medium`, `Low`), and deadline date.
-- **Manage Tasks**: Mark tasks as completed or pending, edit task details inline, search, sort by newest/priority/deadline, and delete tasks (with undo support).
-- **Filter Views**: Filter tasks by **All**, **Pending**, and **Completed** with live counts.
-- **Task Statistics**: View Total Tasks, Pending (with overdue/high-priority breakdown), Completed, and Completion Rate.
-- **Browser `localStorage` Persistence**: Tasks automatically save in your browser and persist across refreshes.
-- **JSON Backup**: Export your tasks as `.json` or import a saved backup anytime.
-- **Demo AI Suggestions**: Clearly labelled simulated offline AI panel that analyses your current deadlines and priorities locally.
+- Create, edit and delete tasks.
+- Set priorities and deadlines.
+- Mark tasks as completed.
+- Search, filter and sort tasks.
+- Track task statistics.
+- Save tasks locally using browser storage.
+- Export and import tasks using JSON backups.
+- Generate AI-powered task suggestions using Gemini.
 
-## Running Locally
+## Technology Stack
 
-1. Install **Node.js** (v18 or newer).
-2. Install project dependencies:
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- Gemini API
+- Vercel
+
+## Run Locally
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/vansh75sharma-design/ai-task-organiser.git
+   ```
+2. Open the project folder:
+   ```bash
+   cd ai-task-organiser
+   ```
+3. Install dependencies:
    ```bash
    npm install
    ```
-3. Start the development server:
+4. Start the development server:
    ```bash
    npm run dev
    ```
-4. Open the local URL shown in your terminal (default: `http://localhost:3000`).
 
-## Building & Exporting
+## AI Configuration
 
-To generate a production static bundle in the `dist/` folder:
+The AI suggestions feature uses a server-side Vercel API route.
 
-```bash
-npm run build
-```
+Add your `GEMINI_API_KEY` as a Vercel Environment Variable. Never expose your API key in frontend code or commit it to GitHub.
 
-You can preview the production build locally with:
+The task management features can still be used without AI configuration.
 
-```bash
-npm run preview
-```
+## Data Storage
 
-Deploy the `dist/` directory to any static hosting service such as **Vercel**, **Netlify**, **Cloudflare Pages**, or **GitHub Pages**.
+Tasks are stored in the browser's local storage. They are not automatically synced between devices or browsers. Use JSON export to create backups.
+
+## Deployment
+
+This project is deployed using Vercel.
+
+## About
+
+Created as a practical portfolio project to explore modern web development and AI integration.
+
+**Developer:** Vansh Sharma
